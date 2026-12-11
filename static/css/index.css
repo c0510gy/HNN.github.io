@@ -1,6 +1,6 @@
 @font-face {
   font-family: "DM Sans";
-  src: url("../fonts/dm-sans-latin.woff2") format("woff2");
+  src: url("../fonts/dm-sans-latin.woff2?v=3") format("woff2");
   font-style: normal;
   font-weight: 100 900;
   font-display: swap;
@@ -158,7 +158,7 @@ body {
   position: absolute;
   z-index: -1;
   inset: 0;
-  background: url("../images/hnn-field.webp") center / 100% 100% no-repeat;
+  background: url("../images/hnn-field.webp?v=3") center / 100% 100% no-repeat;
   mask-image: linear-gradient(to right, black 7%, #0007 22%, #0007 78%, black 93%);
 }
 
@@ -244,7 +244,7 @@ body {
   .paper-header::before {
     mask-image: linear-gradient(to right, black, #0005 11%, #0005 89%, black);
     background-image: linear-gradient(transparent 34%, #060914a6 50% 64%, transparent 80%),
-                      url("../images/hnn-field.webp");
+                      url("../images/hnn-field.webp?v=3");
   }
 }
 
@@ -252,7 +252,7 @@ body {
   .paper-header::before {
     background-size: 100% 23rem;
     background-position: top, bottom;
-    background-image: url("../images/hnn-field.webp"), url("../images/hnn-field.webp");
+    background-image: url("../images/hnn-field.webp?v=3"), url("../images/hnn-field.webp?v=3");
     mask-image: linear-gradient(black, #0005 13rem, transparent 23rem,
                                transparent calc(100% - 23rem), #0006 calc(100% - 9rem), black);
   }
