@@ -4,12 +4,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Hyperdimensional Neural Networks | AAAI 2027</title>
-  <link rel="icon" href="static/images/favicon.ico?v=2" type="image/x-icon" sizes="16x16 32x32 48x48 64x64">
-  <link rel="preload" href="static/fonts/stix-two-text-medium.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="icon" href="static/images/favicon.ico?v=3" type="image/x-icon" sizes="16x16 32x32 48x48 64x64">
+  <link rel="preload" href="static/fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="static/css/bulma.min.css">
   <link rel="stylesheet" href="static/css/index.css">
   <script defer src="static/js/fontawesome.all.min.js"></script>
   <script defer src="static/js/result-gallery.js"></script>
+  <script defer src="static/js/citation.js"></script>
 </head>
 <body>
   <main id="main-content">
@@ -19,13 +20,13 @@
           <div class="columns is-centered">
             <div class="column has-text-centered">
               <h1 class="title is-1 publication-title" id="paper-title">Hyperdimensional Neural Networks</h1>
-              <p class="subtitle is-4 publication-subtitle">Bridging Hyperdimensional Computing and Deep Neural Networks for Joint <span class="is-inline-block">Bit-Flip</span> Robustness and Performance Scaling</p>
+              <p class="publication-subtitle">Bridging Hyperdimensional Computing and Deep Neural Networks <span class="subtitle-ending">for Joint <span class="is-inline-block">Bit-Flip</span> Robustness and Performance Scaling</span></p>
               <div class="publication-venue">
                 <p class="venue-name"><a href="https://aaai.org/conference/aaai/aaai-27/"><strong>AAAI 2027</strong> <span>Forty-First AAAI Conference on Artificial Intelligence</span></a></p>
                 <p class="venue-details"><span>Palais des congrès de Montréal, Montréal, Canada</span><span>13.19% acceptance rate</span></p>
               </div>
-              <div class="is-size-5 publication-authors" aria-label="Authors">
-                <span class="author-block">Sanggeon Yun<sup>1</sup>,</span>
+              <div class="publication-authors" aria-label="Authors">
+                <span class="author-block">Sanggeon Yun<sup>1,*</sup>,</span>
                 <span class="author-block">Ryozo Masukawa<sup>1</sup>,</span>
                 <span class="author-block">Hyunwoo Oh<sup>1</sup>,</span>
                 <span class="author-block">SungHeon Jeong<sup>1</sup>,</span>
@@ -39,35 +40,22 @@
                 <span class="author-block"><sup>1</sup> University of California, Irvine</span>
                 <span class="author-block"><sup>2</sup> Intel Corporation</span>
                 <span class="author-block"><sup>3</sup> Northeastern University</span>
-                <span class="author-block"><sup>4</sup> Syracuse University</span><br>
-                <small><sup>*</sup> Corresponding author</small>
+                <span class="author-block"><sup>4</sup> Syracuse University</span>
               </div>
-              <ul class="author-emails" aria-label="Author email addresses">
-                <li><a href="mailto:sanggeoy@uci.edu" aria-label="Email Sanggeon Yun at sanggeoy@uci.edu">sanggeoy@uci.edu</a></li>
-                <li><a href="mailto:rmasukaw@uci.edu" aria-label="Email Ryozo Masukawa at rmasukaw@uci.edu">rmasukaw@uci.edu</a></li>
-                <li><a href="mailto:hyunwooo@uci.edu" aria-label="Email Hyunwoo Oh at hyunwooo@uci.edu">hyunwooo@uci.edu</a></li>
-                <li><a href="mailto:sungheoj@uci.edu" aria-label="Email SungHeon Jeong at sungheoj@uci.edu">sungheoj@uci.edu</a></li>
-                <li><a href="mailto:raheebh@uci.edu" aria-label="Email Raheeb Hassan at raheebh@uci.edu">raheebh@uci.edu</a></li>
-                <li><a href="mailto:pietro.mercati@intel.com" aria-label="Email Pietro Mercati at pietro.mercati@intel.com">pietro.mercati@intel.com</a></li>
-                <li><a href="mailto:m.imani@northeastern.edu" aria-label="Email Mahdi Imani at m.imani@northeastern.edu">m.imani@northeastern.edu</a></li>
-                <li><a href="mailto:ndbastia@syr.edu" aria-label="Email Nathaniel D. Bastian at ndbastia@syr.edu">ndbastia@syr.edu</a></li>
-                <li><a href="mailto:m.imani@uci.edu" aria-label="Email Mohsen Imani at m.imani@uci.edu">m.imani@uci.edu</a></li>
+              <p class="contact-label" id="correspondence"><sup>*</sup> Corresponding authors</p>
+              <ul class="author-emails" aria-labelledby="correspondence">
+                <li>Sanggeon Yun (<a href="mailto:sanggeoy@uci.edu">sanggeoy@uci.edu</a>)</li>
+                <li>Mohsen Imani (<a href="mailto:m.imani@uci.edu">m.imani@uci.edu</a>)</li>
               </ul>
-              <div class="column has-text-centered">
-                <div class="publication-links">
-                  <span class="link-block">
-                    <button class="button is-normal is-rounded is-dark" type="button" disabled>
-                      <span class="icon" aria-hidden="true"><i class="fas fa-file-pdf"></i></span>
-                      <span>Paper PDF (TBA)</span>
-                    </button>
-                  </span>
-                  <span class="link-block">
-                    <a class="button is-normal is-rounded is-dark" href="https://github.com/c0510gy/HNN">
-                      <span class="icon" aria-hidden="true"><i class="fab fa-github"></i></span>
-                      <span>Code</span>
-                    </a>
-                  </span>
-                </div>
+              <div class="publication-links">
+                <a class="button preprint-link" href="static/pdfs/AAAI27_HNNs_preprint_v1.pdf">
+                  <span class="icon" aria-hidden="true"><i class="fas fa-file-pdf"></i></span>
+                  <span>Early preprint (PDF)</span>
+                </a>
+                <a class="button code-link" href="https://github.com/c0510gy/HNN">
+                  <span class="icon" aria-hidden="true"><i class="fab fa-github"></i></span>
+                  <span>Code</span>
+                </a>
               </div>
             </div>
           </div>
@@ -83,6 +71,11 @@
         <p><strong>Figure 1.</strong> On CIFAR-10 and SVHN, several HNNs (magenta) reach the upper right, combining high clean accuracy with high retention. Retention is the percentage of clean accuracy that remains at a 1% bit-error rate in the stored INT4 weights.</p>
       </figcaption>
     </figure>
+
+    <section class="abstract-section" aria-labelledby="abstract">
+      <h2 class="title is-3 has-text-centered" id="abstract">Abstract</h2>
+      <p>Deep neural networks (DNNs) achieve strong performance scalability through deep feature learning, yet store each learned parameter in a single dimension, leaving them vulnerable to random bit flips. Hyperdimensional computing (HDC) instead distributes every parameter across the many dimensions of a <em>hypervector</em> via HDC encoding, gaining robustness scalability but remaining shallow and far below the performance of DNNs. We introduce <em>hyperceptrons</em>, a generalization of perceptrons that decouples learned weights from their deployed representations through a fixed encoder. Identity encoding recovers conventional DNNs, whereas holographic HDC encoding deploys learned weights as distributed hypervectors. Stacking holographic hyperceptrons yields <em>hyperdimensional neural networks</em> (HNNs), extending HDC along the performance axis through depth and DNNs along the robustness axis through hyperdimensionality. We characterize when encoded layers preserve ordinary neural computation and establish how hyperceptrons scale robustness against independent random bit errors. Experiments across diverse datasets, architectures, and tasks show that depth substantially improves HDC performance, while holographic hyperceptrons consistently improve robustness under random bit flips.</p>
+    </section>
 
     <section class="section results-section" aria-labelledby="results">
       <div class="container is-max-widescreen">
@@ -144,6 +137,29 @@
       </div>
     </section>
 
+    <section class="citation-section" aria-labelledby="citation">
+      <h2 class="title is-3 has-text-centered" id="citation">Citation</h2>
+      <div class="bibtex">
+        <div class="bibtex-header">
+          <span>BibTeX</span>
+          <button type="button" class="copy-bibtex-btn" aria-label="Copy BibTeX" hidden>
+            <span aria-hidden="true"><i class="far fa-copy"></i></span>
+            <span class="copy-text" aria-live="polite">Copy</span>
+          </button>
+        </div>
+        <pre><code id="bibtex-code"><b>@inproceedings</b>{yun2027hyperdimensional,
+  <span><b>title</b> = {{Hyperdimensional Neural Networks: Bridging Hyperdimensional Computing and Deep Neural Networks for Joint Bit-Flip Robustness and Performance Scaling}},</span>
+  <span><b>author</b> = {Yun, Sanggeon and Masukawa, Ryozo and Oh, Hyunwoo and Jeong, SungHeon and Hassan, Raheeb and Mercati, Pietro and Imani, Mahdi and Bastian, Nathaniel D. and Imani, Mohsen},</span>
+  <span><b>booktitle</b> = {Proceedings of the {AAAI} Conference on Artificial Intelligence},</span>
+  <span><b>year</b> = {2027}</span>
+}</code></pre>
+      </div>
+    </section>
+
+    <section class="acknowledgements-section" aria-labelledby="acknowledgements">
+      <h2 class="title is-3 has-text-centered" id="acknowledgements">Acknowledgements</h2>
+      <p>This work was supported in part by the DARPA Young Faculty Award, the National Science Foundation (NSF) under Grants #2127780, #2319198, #2321840, #2312517, and #2235472, the Semiconductor Research Corporation (SRC), the Office of Naval Research through the Young Investigator Program Award, and Grants #N00014-21-1-2225 and N00014-24-1-2547, Army Research Office Grant #W911NF2410360. Additionally, support was provided by the Air Force Office of Scientific Research under Award #FA9550-22-1-0253.</p>
+    </section>
   </main>
 
   <footer class="footer">
